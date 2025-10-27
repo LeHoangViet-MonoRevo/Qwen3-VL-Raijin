@@ -26,7 +26,13 @@ VIDEOCHATGPT = {
     "data_path": "PATH_TO_VIDEOCHATGPT_DATA",
 }
 
+DUMMY = {
+    "annotation_path": "/home/vietlh/Desktop/projects/Qwen3-VL-Raijin/qwen-vl-finetune/dummy_dataset/annotations.json",
+    "data_path": "/home/vietlh/Desktop/projects/Qwen3-VL-Raijin/qwen-vl-finetune/dummy_dataset",
+}
+
 data_dict = {
+    "dummy": DUMMY,
     "cambrian_737k": CAMBRIAN_737K,
     "cambrian_737k_pack": CAMBRIAN_737K_PACK,
     "mp_doc": MP_DOC,

@@ -1,0 +1,15 @@
+[
+    {
+        "image": "images/sample1.jpg",
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image>\nHow many people in this image?"
+            },
+            {
+                "from": "gpt",
+                "value": "No one."
+            }
+        ]
+    }
+]
