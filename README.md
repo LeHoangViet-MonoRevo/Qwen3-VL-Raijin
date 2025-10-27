@@ -59,7 +59,9 @@ Available in Dense and MoE architectures that scale from edge to cloud, with Ins
 
 
 ## News
-
+* 2025.10.21: We have released the **Qwen3-VL-2B** ([Instruct](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct)/[Thinking](https://huggingface.co/Qwen/Qwen3-VL-2B-Thinking)) and **Qwen3-VL-32B** ([Instruct](https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct)/[Thinking](https://huggingface.co/Qwen/Qwen3-VL-32B-Thinking)). Enjoy it!
+* 2025.10.15: We have released the **Qwen3-VL-4B** ([Instruct](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct)/[Thinking](https://huggingface.co/Qwen/Qwen3-VL-4B-Thinking)) and **Qwen3-VL-8B** ([Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct)/[Thinking](https://huggingface.co/Qwen/Qwen3-VL-8B-Thinking)). Enjoy it!
+* 2025.10.4: We have released the [Qwen3-VL-30B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Instruct) and [Qwen3-VL-30B-A3B-Thinking](https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Thinking). We have also released the FP8 version of the Qwen3-VL models — available in our [HuggingFace collection](https://huggingface.co/collections/Qwen/qwen3-vl-68d2a7c1b8a8afce4ebd2dbe) and [ModelScope collection](https://modelscope.cn/collections/Qwen3-VL-5c7a94c8cb144b).
 * 2025.09.23: We have released the [Qwen3-VL-235B-A22B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct) and [Qwen3-VL-235B-A22B-Thinking](https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Thinking). For more details, please check our [blog](https://qwen.ai/blog?id=99f0335c4ad9ff6153e517418d48535ab6d8afef&from=research.latest-advancements-list)!
 * 2025.04.08: We provide the [code](https://github.com/QwenLM/Qwen2.5-VL/tree/main/qwen-vl-finetune) for fine-tuning Qwen2-VL and Qwen2.5-VL.
 * 2025.03.25: We have released the [Qwen2.5-VL-32B](https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct). It is smarter and its responses align more closely with human preferences. For more details, please check our [blog](https://qwenlm.github.io/blog/qwen2.5-vl-32b/)!
@@ -72,20 +74,35 @@ Available in Dense and MoE architectures that scale from edge to cloud, with Ins
 
 ## Performance
 
-#### Visual Tasks:
+### Visual Tasks
 
 <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg" width="48%" />
-    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_thinking_vl.jpg" width="48%" />
+    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl.jpg" width="24%" />
+    <img src="https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3-VL/table_thinking_vl_.jpg" width="24%" />
+	<img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_vl-30a3.jpg" width="26%" />
+    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_thinking_vl_30A3.jpg" width="22.5%" />
 </div>
-
-#### Pure Text Tasks:
 
 <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_text.jpg" width="48%" />
-    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_thinking_text.jpg" width="48%" />
+    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/qwen3vl_2b_32b_vl_instruct.jpg" width="30%" />
+    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/qwen3vl_2b_32b_vl_thinking.jpg" width="24%" />
 </div>
 
+
+### Text-Centric Tasks
+
+<div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_text.jpg" width="30%" />
+    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_thinking_text.jpg" width="32%" />
+	<img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/table_nothinking_text-30a3.jpg" width="30%" />
+</div>
+
+
+
+<div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/qwen3vl_4b_8b_text_instruct.jpg" width="33%" />
+    <img src="https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3-VL/qwen3vl_4b_8b_text_thinking.jpg" width="28%" />
+</div>
 
 
 ## Cookbooks
@@ -111,10 +128,9 @@ We are preparing [cookbooks](https://github.com/QwenLM/Qwen3-VL/tree/main/cookbo
 
 Below, we provide simple examples to show how to use Qwen3-VL with 🤖 ModelScope and 🤗 Transformers.
 
-The code of Qwen3-VL has been in the latest Hugging face transformers and we advise you to build from source with command:
 ```
-pip install git+https://github.com/huggingface/transformers
-# pip install transformers==4.57.0 # currently, V4.57.0 is not released
+# The Qwen3-VL model requires transformers >= 4.57.0
+pip install "transformers>=4.57.0"
 ```
 
 ### 🤖 ModelScope
@@ -404,7 +420,7 @@ pip install qwen-vl-utils==0.0.14
 
 Compared to previous version, the new `qwen-vl-utils` introduces:
 
-- "image_path_size": `14` for Qwen2.5-VL and `16` for Qwen3-VL. Default set to `14`.
+- "image_patch_size": `14` for Qwen2.5-VL and `16` for Qwen3-VL. Default set to `14`.
 
 - "return_video_metadata"(Qwen3-VL only): Due to the new video processor, if True, each video returns as (video_tensor, video_metadata). Default set to `False`.
 
@@ -838,48 +854,43 @@ cd docker && bash run_web_demo.sh -c /your/path/to/qwen3vl/weight --port 8881
 
 ## Deployment
 
-We recommend using vLLM for fast Qwen3-VL deployment and inference. You need to install `vllm>0.10.2` to enable Qwen3-VL support. You can also use our [official docker image](#-docker).
+We recommend using vLLM for fast Qwen3-VL deployment and inference. You need to install `vllm>=0.11.0` to enable Qwen3-VL support. You can also use our [official docker image](#-docker).
 
-You can also check [vLLM official documentation](https://docs.vllm.ai/en/latest/serving/multimodal_inputs.html) for more details about online serving and offline inference.
+Please check [vLLM official documentation](https://docs.vllm.ai/en/latest/serving/multimodal_inputs.html) for more details about online serving and offline inference for multimodal models.
 
 ### Installation
 ```bash
-pip install git+https://github.com/huggingface/transformers
 pip install accelerate
 pip install qwen-vl-utils==0.0.14
-# pip install 'vllm>0.10.2' # If this is not working use the below one. 
-uv pip install -U vllm \
-    --torch-backend=auto \
-    --extra-index-url https://wheels.vllm.ai/nightly
+# Install the latest version of vLLM 'vllm>=0.11.0'
+uv pip install -U vllm
 ```
 
 ### Online Serving
 You can start either a vLLM or SGLang server to serve LLMs efficiently, and then access it using an OpenAI-style API.
+
+The following launch command is applicable to H100/H200; for more efficient deployment or deployment on other GPUs, please refer to the [vLLM community guide](https://docs.vllm.ai/projects/recipes/en/latest/Qwen/Qwen3-VL.html).
+
 * vLLM server
 ```shell
-# FP8 requires NVIDIA H100+ and CUDA 12+
-python -m vllm.entrypoints.openai.api_server \
-  --model Qwen/Qwen3-VL-235B-A22B-Instruct\
-  --served-model-name Qwen/Qwen3-VL-235B-A22B-Instruct \
+# Efficient inference with FP8 checkpoint
+# Requires NVIDIA H100+ and CUDA 12+
+vllm serve Qwen/Qwen3-VL-235B-A22B-Instruct-FP8 \
   --tensor-parallel-size 8 \
   --mm-encoder-tp-mode data \
   --enable-expert-parallel \
+  --async-scheduling \
+  --media-io-kwargs '{"video": {"num_frames": -1}}' \
   --host 0.0.0.0 \
-  --port 22002 \
-  --dtype bfloat16 \
-  --gpu-memory-utilization 0.70 \
-  --quantization fp8 \
-  --distributed-executor-backend mp
+  --port 22002
 ```
-* SGLang server:
+* SGLang server
 ```
 python -m sglang.launch_server \
-   --model-path Qwen/Qwen3-VL-235B-A22B-Instruct\
+   --model-path Qwen/Qwen3-VL-235B-A22B-Instruct \
    --host 0.0.0.0 \
    --port 22002 \
-   --tp 8 \
-   --max-num-batched-tokens 8192 \
-   --max-num-seqs 256
+   --tp 8
 ```
 * Image Request Example
 ```python
@@ -912,7 +923,7 @@ messages = [
 
 start = time.time()
 response = client.chat.completions.create(
-    model="Qwen/Qwen3-VL-235B-A22B-Instruct",
+    model="Qwen/Qwen3-VL-235B-A22B-Instruct-FP8",
     messages=messages,
     max_tokens=2048
 )
@@ -949,10 +960,18 @@ messages = [
 ]
 
 start = time.time()
+
+# When vLLM is launched with `--media-io-kwargs '{"video": {"num_frames": -1}}'`,
+# video frame sampling can be configured via `extra_body` (e.g., by setting `fps`).
+# This feature is currently supported only in vLLM.
+#
+# By default, `fps=2` and `do_sample_frames=True`.
+# With `do_sample_frames=True`, you can customize the `fps` value to set your desired video sampling rate.
 response = client.chat.completions.create(
-    model="Qwen/Qwen3-VL-235B-A22B-Instruct",
+    model="Qwen/Qwen3-VL-235B-A22B-Instruct-FP8",
     messages=messages,
-    max_tokens=2048
+    max_tokens=2048,
+    extra_body={"mm_processor_kwargs": {"fps": 2, "do_sample_frames": True}}
 )
 
 print(f"Response costs: {time.time() - start:.2f}s")
@@ -999,6 +1018,19 @@ def prepare_inputs_for_vllm(messages, processor):
 
 
 if __name__ == '__main__':
+    # messages = [
+    #     {
+    #         "role": "user",
+    #         "content": [
+    #             {
+    #                 "type": "video",
+    #                 "video": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen2-VL/space_woaudio.mp4",
+    #             },
+    #             {"type": "text", "text": "这段视频有多长"},
+    #         ],
+    #     }
+    # ]
+
     messages = [
         {
             "role": "user",
@@ -1012,17 +1044,15 @@ if __name__ == '__main__':
         }
     ]
 
-    checkpoint_path = "Qwen/Qwen3-VL-235B-A22B-Instruct"
+    # TODO: change to your own checkpoint path
+    checkpoint_path = "Qwen/Qwen3-VL-235B-A22B-Instruct-FP8"
     processor = AutoProcessor.from_pretrained(checkpoint_path)
     inputs = [prepare_inputs_for_vllm(message, processor) for message in [messages]]
 
     llm = LLM(
         model=checkpoint_path,
-        trust_remote_code=True,
-        gpu_memory_utilization=0.97,
-        enforce_eager=False,
-        max_model_len=8192,
-        max_num_seqs=8,
+        mm_encoder_tp_mode="data",
+        enable_expert_parallel=True,
         tensor_parallel_size=torch.cuda.device_count(),
         seed=0
     )
@@ -1098,6 +1128,38 @@ if __name__ == "__main__":
     response = llm.generate(prompt=text, image_data=image_inputs, sampling_params=sampling_params)
     print(f"Response costs: {time.time() - start:.2f}s")
     print(f"Generated text: {response['text']}")
+```
+
+
+## Evaluation Reproduction
+To facilitate faithful reproduction of our reported results, we summarize our official evaluation settings below.
+- Inference runtime: [vLLM](https://github.com/vllm-project/vllm)
+- Evaluation frameworks: [VLMEvalKit](https://github.com/open-compass/VLMEvalKit), [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval)
+- Notes:
+  - For a few benchmarks, we slightly modified the evaluation prompts; detailed changes will be documented in the upcoming technical report.
+  - A small number of benchmarks are internally constructed; we plan to release the code and reproduction assets afterwards.
+### Generation Hyperparameters
+#### Instruct models
+```bash
+export greedy='false'
+export seed=3407
+export top_p=0.8
+export top_k=20
+export temperature=0.7
+export repetition_penalty=1.0
+export presence_penalty=1.5
+export out_seq_length=32768
+```
+#### Thinking models
+```bash
+export greedy='false'
+export seed=1234
+export top_p=0.95
+export top_k=20
+export repetition_penalty=1.0
+export presence_penalty=0.0
+export temperature=0.6
+export out_seq_length=40960
 ```
 
 
